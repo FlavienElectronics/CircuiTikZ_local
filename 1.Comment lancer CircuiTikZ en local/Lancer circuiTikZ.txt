@@ -1,0 +1,7 @@
+Have Node.js installed
+Clone the repository
+Run "npm install" in terminal in project directory
+Run "npm start" in terminal in project directory
+Open website at URL provided in command line output
+
+Il faut ouvrir avec git bash puis faire npm install suivi de npm start et lancer le lien donné dans le terminal

@@ -1,0 +1,7 @@
+IDI_ICON1 ICON "mon_icone.ico" > a mettre dans le fichier ressources.rc
+
+Compilation de la ressource:
+windres ressources.rc -O coff -o ressources.res
+
+Compilation de l'executable:
+gcc mon_programme.c ressources.res -o mon_programme.exe
